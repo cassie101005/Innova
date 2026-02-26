@@ -1,0 +1,45 @@
+[2026-02-25 19:29:08] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:29:14] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:29:14] [::1] Login attempt log error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.login_attempts' doesn't exist
+[2026-02-25 19:29:27] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:29:27] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:29:27] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:29:27] [::1] Login attempt log error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.login_attempts' doesn't exist
+[2026-02-25 19:29:45] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:29:45] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:29:45] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:29:45] [::1] Login attempt log error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.login_attempts' doesn't exist
+[2026-02-25 19:29:46] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:29:46] [::1] Login attempt log error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.login_attempts' doesn't exist
+[2026-02-25 19:29:54] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:34:42] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:34:47] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:34:52] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:35:06] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:35:06] [::1] Login attempt log error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.login_attempts' doesn't exist
+[2026-02-25 19:35:29] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:35:41] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:35:41] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:35:41] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:35:41] [::1] Login attempt log error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.login_attempts' doesn't exist
+[2026-02-25 19:35:49] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:38:35] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:46:32] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:46:35] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:46:38] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:46:39] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:46:40] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:46:41] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:46:43] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:46:45] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:46:47] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:46:47] [::1] Login attempt log error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.login_attempts' doesn't exist
+[2026-02-25 19:46:48] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:52:57] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:52:59] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:53:33] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:53:40] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:53:46] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
+[2026-02-25 19:53:46] [::1] Audit log error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'registro_id' in 'field list'
+[2026-02-25 19:53:46] [::1] Audit log error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'registro_id' in 'field list'
+[2026-02-25 19:55:31] [::1] Rate limit error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'innova_saas.rate_limits' doesn't exist
